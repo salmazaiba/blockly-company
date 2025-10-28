@@ -1,0 +1,24 @@
+/* Import Tailwind base styles */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ensure full viewport layout */
+html, body, #root, .App {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Optional: smooth map rendering */
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+}
+
+/* Optional: subtle background */
+body {
+  background-color: #f9fafb;
+  font-family: 'Inter', sans-serif;
+}
